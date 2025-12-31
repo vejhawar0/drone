@@ -1,0 +1,9 @@
+---- DEC 15 ----
+Current MCU Selection for the FC:
+- STM32F405XXX
+	- Good enough for compute and is already used in betaflight
+- STM32F7XXXX:
+	- High speed filtering and more UARTs and DMA
+
+
+

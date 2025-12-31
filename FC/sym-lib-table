@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "STM32F405RGT6")(type "KiCad")(uri "/Users/vjhawar/Desktop/drone/parts/STM32F405RGT6.kicad_sym")(options "")(descr ""))
+  (lib (name "HASS0018")(type "KiCad")(uri "/Users/vjhawar/Desktop/drone/parts/HASS0018.kicad_sym")(options "")(descr ""))
+  (lib (name "ICM20602")(type "KiCad")(uri "/Users/vjhawar/Desktop/drone/parts/ICM20602.kicad_sym")(options "")(descr ""))
+)
