@@ -7,27 +7,47 @@
 	(lib_symbols)
 	(bus
 		(pts
-			(xy 87.63 76.2) (xy 101.6 76.2)
+			(xy 157.48 81.28) (xy 189.23 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9dcae19-1c3b-4cc2-b98d-0ac9aa97bcaf")
+		(uuid "53ba389b-e567-4826-be46-5aac9ead9145")
 	)
 	(bus
 		(pts
-			(xy 87.63 72.39) (xy 101.6 72.39)
+			(xy 157.48 73.66) (xy 189.23 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c31b11c6-7a3d-4807-9841-8505f4edde10")
+		(uuid "8424888d-7b99-4f4e-bbf6-83db63811012")
+	)
+	(bus
+		(pts
+			(xy 157.48 77.47) (xy 189.23 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9682904c-8c3d-47a2-8f9a-a1762131f5af")
+	)
+	(bus
+		(pts
+			(xy 157.48 90.17) (xy 189.23 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab4bfe3d-ec21-418d-bda4-dd1c4fb29975")
 	)
 	(sheet
-		(at 101.6 67.31)
-		(size 26.67 49.53)
+		(at 189.23 62.23)
+		(size 26.67 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -42,7 +62,7 @@
 		)
 		(uuid "53d39416-d868-4ce1-8bc5-a8470238f252")
 		(property "Sheetname" "Connectors"
-			(at 101.6 66.5984 0)
+			(at 189.23 61.5184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -51,7 +71,7 @@
 			)
 		)
 		(property "Sheetfile" "connector.kicad_sch"
-			(at 101.6 117.4246 0)
+			(at 189.23 83.1346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -60,7 +80,7 @@
 			)
 		)
 		(pin "{DP, DM}" bidirectional
-			(at 101.6 72.39 180)
+			(at 189.23 77.47 180)
 			(uuid "f2140516-6c1b-4906-9db4-e9f468940739")
 			(effects
 				(font
@@ -70,7 +90,7 @@
 			)
 		)
 		(pin "{SWDIO, SWCLK, NRST}" bidirectional
-			(at 101.6 76.2 180)
+			(at 189.23 81.28 180)
 			(uuid "4e0b93a3-583c-4f66-93cd-79a5679535a8")
 			(effects
 				(font
@@ -79,8 +99,8 @@
 				(justify left)
 			)
 		)
-		(pin "SD{SCL, MISO, MOSI, CS}" bidirectional
-			(at 101.6 80.01 180)
+		(pin "SD{SCK, MISO, MOSI, CS}" bidirectional
+			(at 189.23 73.66 180)
 			(uuid "876793ad-da7f-410c-becc-628675779371")
 			(effects
 				(font
@@ -98,7 +118,7 @@
 		)
 	)
 	(sheet
-		(at 172.72 27.94)
+		(at 189.23 87.63)
 		(size 39.37 20.32)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -114,7 +134,7 @@
 		)
 		(uuid "a922cc23-95c5-411f-a0b3-e5364d5ad44a")
 		(property "Sheetname" "Sensors"
-			(at 172.72 27.2284 0)
+			(at 189.23 86.9184 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -123,7 +143,7 @@
 			)
 		)
 		(property "Sheetfile" "sensors.kicad_sch"
-			(at 172.72 48.8446 0)
+			(at 189.23 108.5346 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -132,7 +152,7 @@
 			)
 		)
 		(pin "IMU{SCL, MOSI, MISO, CS, INT, SYNC}" bidirectional
-			(at 172.72 30.48 180)
+			(at 189.23 90.17 180)
 			(uuid "de47dfa6-705d-4e94-8dd1-cc916e9aa521")
 			(effects
 				(font
@@ -150,7 +170,7 @@
 		)
 	)
 	(sheet
-		(at 15.24 67.31)
+		(at 85.09 72.39)
 		(size 72.39 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -167,7 +187,7 @@
 		)
 		(uuid "e8556e78-ec97-49fc-a36c-38fccbf766b1")
 		(property "Sheetname" "MCU"
-			(at 15.24 66.5984 0)
+			(at 85.09 71.6784 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -176,7 +196,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 15.24 97.1046 0)
+			(at 85.09 102.1846 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -185,7 +205,7 @@
 			)
 		)
 		(pin "{DP, DM}" bidirectional
-			(at 87.63 72.39 0)
+			(at 157.48 77.47 0)
 			(uuid "268209c6-239d-4bdf-ba10-6f01abbcfd0e")
 			(effects
 				(font
@@ -195,8 +215,38 @@
 			)
 		)
 		(pin "{SWDIO, SWCLK, NRST}" bidirectional
-			(at 87.63 76.2 0)
+			(at 157.48 81.28 0)
 			(uuid "c1da9682-1952-45c9-a3ff-3576e0eb2dcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IMU{SCL, MOSI, MISO, CS, INT, SYNC}" bidirectional
+			(at 157.48 90.17 0)
+			(uuid "a922c28a-7b4d-4a0c-881f-aff4ff8aac27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD{SCK, MISO, MOSI, CS}" bidirectional
+			(at 157.48 73.66 0)
+			(uuid "e0ef5a05-1d9a-493b-b31c-425e49f68b4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "I2C{SCL, SDA}" bidirectional
+			(at 157.48 92.71 0)
+			(uuid "7b4a2413-4c74-4bbd-a48b-f9e13308af94")
 			(effects
 				(font
 					(size 1.27 1.27)
